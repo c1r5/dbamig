@@ -1,4 +1,10 @@
-package gormigrate
+// Package dbamig aplica e reverte migrações numeradas em cima do GORM.
+//
+// As versões são inteiras e contínuas, de 1 até o alvo. Run executa o Up de
+// cada versão até o alvo, sempre, dentro de uma transação. Rollback executa o
+// Down no caminho inverso. Não há tabela de controle: o Up precisa poder rodar
+// de novo.
+package dbamig
 
 import (
 	"fmt"

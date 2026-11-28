@@ -1,4 +1,4 @@
-module github.com/c1r5/gormigrate
+module github.com/c1r5/dbamig
 
 go 1.25.3
 

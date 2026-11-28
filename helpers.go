@@ -1,4 +1,4 @@
-package gormigrate
+package dbamig
 
 import (
 	"gorm.io/gorm"
